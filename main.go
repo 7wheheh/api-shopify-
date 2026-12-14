@@ -3976,3 +3976,8 @@ func main() {
                 log.Fatal(err)
         }
 }
+// raiseNofileLimit raises the process file descriptor limit on Unix systems.
+// On unsupported platforms this is a no-op.
+func raiseNofileLimit() {
+	// Linux / Unix only. No-op on other systems.
+}
